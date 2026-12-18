@@ -1,6 +1,6 @@
 /* =============================================================================
    THE BIRDSEYE SHELL — one drop-in, framework-free home screen for every
-   Accelerated Operating System. Accelerated Experiences LLC · Oct 11 2026.
+   Accelerated Office System. Accelerated Experiences LLC · Oct 11 2026.
 
    Generalized from Steak n Eggs OS (os.js dock / sheet / glide / grab, birdseye.js
    floor plan + at-a-glance, rooms-standard.js skins) and AE Remote Work OS (the
@@ -239,7 +239,7 @@
     var top = document.createElement("div"); top.className = "bs-top"; top.id = "bsTop"; top.setAttribute("role", "banner");
     top.innerHTML = '<div class="bs-in">' +
       '<button type="button" class="bs-back" id="bsBack" aria-label="Back" title="Back">' + BACK + '</button>' +
-      '<a class="bs-aos" href="' + attr(hrefOf("__home")) + '" aria-label="Birdseye — home"><img src="' + attr(b.aos) + '" alt="Accelerated Operating Systems"></a>' +
+      '<a class="bs-aos" href="' + attr(hrefOf("__home")) + '" aria-label="Birdseye — home"><img src="' + attr(b.aos) + '" alt="Accelerated Office Systems"></a>' +
       '<div class="bs-brand"><a href="' + attr(hrefOf("__home")) + '" aria-label="Birdseye">' + iimg("bs-osicon", "os-icon", b.icon) + '</a><span class="bs-names' + (b.versionLine ? ' bs-has-ver' : '') + '"><a class="bs-sys" href="' + attr(hrefOf("__home")) + '">' + esc(b.name) + '</a>' + (b.versionLine ? '<span class="bs-ver">' + esc(b.versionLine) + '</span>' : '') + '<button type="button" class="bs-house" id="bsHouse" aria-label="The business name — tap to change it"></button></span></div>' +
       '<span class="bs-sp"></span>' +
       '<label class="bs-seat"><span class="bs-lbl">Viewing as</span><select id="bsSeat" aria-label="Viewing as"></select></label>' +

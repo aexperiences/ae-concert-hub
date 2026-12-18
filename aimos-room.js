@@ -1,4 +1,4 @@
-/* AIMOS ROOM — the stockroom, inside a vertical operating system.  Accelerated Experiences LLC · Oct 18 2026.
+/* AIMOS ROOM — the stockroom, inside a vertical accelerated office system.  Accelerated Experiences LLC · Oct 18 2026.
    Anthony, Oct 18 2026: put AIMOS in the five systems that live off a shelf (Toolbelt, Steak n Eggs, Smiley,
    Stay@Home, Sleeves). This is the showroom form of AIMOS (aexperiences.studio/apps/aimos/): the same moves —
    find a supply, Pull −, Restock +, Set count, see what is low before it runs out, draft the reorder — on the

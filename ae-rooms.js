@@ -1,4 +1,4 @@
-/* AE ROOMS — the back office every Accelerated Operating System carries.  Accelerated Experiences LLC · Oct 19 2026.
+/* AE ROOMS — the back office every Accelerated Office System carries.  Accelerated Experiences LLC · Oct 19 2026.
    Anthony, Oct 19 2026: "They all should have the default rooms … everything. They need to be pimped out, and we are
    showing the mothership." So every system gets the whole back office, not a stub: the Owner's Manual, IT · System
    Health, HR · People Ops, Law · Contracts, Documents, e-Sign, the Master List, Mail and Skins — in its own trade's words.
